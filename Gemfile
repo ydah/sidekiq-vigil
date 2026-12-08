@@ -14,4 +14,4 @@ gem "rake", "~> 13.0"
 gem "rspec", "~> 3.0"
 gem "rubocop", "~> 1.75", require: false
 gem "simplecov", "~> 1.2", require: false
-gem "webmock", "~> 3.24", require: false
+gem "webmock", "~> 4.0", require: false
