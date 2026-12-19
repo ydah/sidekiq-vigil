@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
-  <title>sidekiq-vigil</title>
-  <path fill="#a6213e" d="M22 4h36l19 23-6 33-31 18L9 60 3 27Z"/>
-  <path fill="#d83b7f" d="M3 27 22 4h36l19 23-37-12Z"/>
-  <path fill="#7b181c" d="M9 60 3 27l15 28 22 23Z"/>
-  <path fill="#d12961" d="m71 60 6-33-15 28-22 23Z"/>
-  <path d="M20 41h10l6-17 8 32 6-15h10" fill="none" stroke="white" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" stroke-linecap="round" stroke-linejoin="round">
+  <title>sidekiq-vigil — A watchtower over a queue</title>
+  <path fill="#F8B73B" d="M41 23 4 8V44L41 31ZM59 23 96 8V44L59 31Z"/>
+  <path fill="#D33C50" d="M34 20 50 7 66 20V39L78 93H22L34 39Z"/>
+  <rect fill="#FFEEA8" x="41" y="22" width="18" height="13" rx="2"/>
+  <path fill="#FFE0C4" d="M33 47H68L70 58H30ZM27 72H73L75 82H25Z"/>
+  <path stroke="#6C3250" stroke-width="5" fill="none" d="M28 40H72M19 93H81"/>
 </svg>
