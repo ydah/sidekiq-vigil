@@ -4,12 +4,14 @@ require "rbconfig"
 require "timeout"
 
 RSpec.describe "Sidekiq Vigil end to end", :e2e do
-  let(:redis_url) { ENV.fetch("VIGIL_REDIS_URL", "redis://127.0.0.1:16379/14") }
   let(:redis) { RedisClient.config(url: redis_url).new_client }
+
+  before(:context) do
+    Sidekiq.configure_client { |config| config.redis = { url: redis_url } }
+  end
 
   before do
     redis.call("FLUSHDB")
-    Sidekiq.configure_client { |config| config.redis = { url: redis_url } }
   end
 
   it "receives digest and resolved Block Kit events from an actual Sidekiq process" do
@@ -73,6 +75,10 @@ RSpec.describe "Sidekiq Vigil end to end", :e2e do
     expect(payload.fetch("text")).to include("redis_health")
   ensure
     slack&.stop
+  end
+
+  def redis_url
+    ENV.fetch("VIGIL_REDIS_URL", "redis://127.0.0.1:16379/14")
   end
 
   def next_message(server, prefix: nil)
